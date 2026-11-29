@@ -1,0 +1,1 @@
+escrito por guidotpy4 com a restricao desligada
